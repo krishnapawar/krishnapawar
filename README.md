@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=npm" alt="NPM profile"></a>
+  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
   <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
   <a href="https://x.com/krishna_p_15"><img src="https://img.shields.io/badge/X-@krishna__p__15-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=x" alt="X profile"></a>
   <a href="https://www.instagram.com/krishna_p_15"><img src="https://img.shields.io/badge/Instagram-@krishna__p__15-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=instagram" alt="Instagram profile"></a>
@@ -159,6 +160,7 @@ npx node-simple-scaffold
   <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://github.com/krishnapawar"><img src="https://img.shields.io/badge/GitHub-krishnapawar-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=github" alt="GitHub profile"></a>
   <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=npm" alt="NPM profile"></a>
+  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-1D4ED8?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
 </p>
 
 <a href="https://github.com/krishnapawar">
