@@ -40,12 +40,19 @@
 <img src="assets/title-work.svg" width="100%" alt="03 Selected Work — Products, not assignments.">
 
 <img src="assets/project-bambiniti.svg" width="100%" alt="Bambiniti: AI-Powered Pediatric Wellness Platform built with React.js (Next.js), Python (FastAPI), PostgreSQL, OpenAI API, RAG, RSA-512.">
+
 <img src="assets/project-medwire.svg" width="100%" alt="MedWire: Smart Health Records Management Platform built with Python, FastAPI, PostgreSQL, React.js, React Native APIs, OpenAI API.">
+
 <img src="assets/project-freightlens.svg" width="100%" alt="FreightLens: Real-Time Ocean Freight Visibility Platform led as Senior Lead Developer using Node.js, Express.js, React.js, PostgreSQL, Socket.IO.">
+
 <img src="assets/project-vnail360.svg" width="100%" alt="Vnail360: Multi-Tenant Salon Management SaaS Platform led as Senior Lead Developer using Node.js, Express.js, React.js, MySQL, Socket.IO, AWS S3.">
+
 <img src="assets/project-flywin.svg" width="100%" alt="Flywin: Real-Time Crash Multiplier Game Engine built with Node.js, Express.js, Next.js, Socket.IO.">
+
 <img src="assets/project-pixominia.svg" width="100%" alt="Pixominia: Animation Asset Marketplace built with Node.js, Express.js, React.js, MongoDB, AWS S3.">
+
 <img src="assets/project-icrm.svg" width="100%" alt="ICRM Online: Cloud-Based Medical CRM and Practice Management Platform built with Laravel, Vue.js, MySQL, Socket.IO, AWS.">
+
 <img src="assets/project-retentionbeast.svg" width="100%" alt="RetentionBeast: eCommerce Retention SaaS built with Laravel, React, MySQL, Socket.IO, AWS.">
 
 <details>
@@ -95,6 +102,9 @@ npx node-simple-scaffold
 <a name="toolkit"></a>
 <img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/tech-constellation.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, Python, PHP, Node.js, Express, FastAPI, Laravel, React, Next.js, Vue.js, GenAI, RAG, OpenAI, Claude, PostgreSQL, MySQL, MongoDB, RSA-512, AWS, Docker, CI/CD, TDD.">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,python,fastapi,php,laravel,mysql,postgres,mongodb,aws,docker,git&theme=dark" alt="Tech Stack Icons">
+</p>
 
 <a name="experience"></a>
 <img src="assets/title-experience.svg" width="100%" alt="06 Experience — 5+ years in production.">
@@ -112,7 +122,13 @@ npx node-simple-scaffold
 
 <a name="education"></a>
 <img src="assets/title-education.svg" width="100%" alt="07 Education — Academic foundation.">
-<img src="assets/education.svg" width="100%" alt="Education: M.Tech CSE at Swami Vivekanand Institute, Indore (2021–2023) and B.E. Computer Science at Malwa Institute of Technology, Indore (2014–2018).">
+<img src="assets/education.svg" width="100%" alt="Education: M.Tech CSE at Swami Vivekanand Institute, Indore (2021–2024) and B.E. Computer Science at Malwa Institute of Technology, Indore (2014–2018).">
+
+<!-- Uncomment after running 'Generate Contribution Snake' in GitHub Actions:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krishnapawar/krishnapawar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake eating GitHub contributions">
+</p>
+-->
 
 <a name="connect"></a>
 <img src="assets/title-connect.svg" width="100%" alt="08 Connect — Let's build something scalable.">
