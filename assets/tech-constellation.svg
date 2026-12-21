@@ -3,12 +3,11 @@
   <desc id="tc-d">Languages: PHP, JavaScript, TypeScript, Python. Frameworks: Laravel, CodeIgniter, Django, React, Vue.js, Inertia.js, Express.js. Databases: MySQL, PostgreSQL, MongoDB, Redis. Cloud AWS: S3, EC2, RDS, Lambda, CloudWatch, Route 53, IAM. Tools and Realtime: Node.js, Docker, Linux, Git, Socket.IO, REST API, TailwindCSS, Bootstrap, TDD.</desc>
   <defs>
     <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1524"/><stop offset="1" stop-color="#070B13"/></linearGradient>
-    <radialGradient id="tc-glow" cx="85%" cy="80%" r="70%"><stop offset="0" stop-color="#1D4ED8" stop-opacity=".32"/><stop offset="1" stop-color="#0D1524" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tc-glow" cx="85%" cy="80%" r="70%"><stop offset="0" stop-color="#1D4ED8" stop-opacity=".35"/><stop offset="1" stop-color="#0D1524" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .tc-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .tc-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .tc-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .tc-card { animation: tc-in .9s cubic-bezier(.16,1,.3,1) both; }
     @keyframes tc-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .tc-card { animation: none; } }
@@ -18,9 +17,29 @@
   <rect width="1200" height="360" rx="20" fill="url(#tc-glow)"/>
   <rect x=".5" y=".5" width="1199" height="359" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
 
+  <!-- Constellation connector lines -->
+  <g stroke="#38BDF8" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 6">
+    <line x1="392" y1="100" x2="422" y2="100"/>
+    <line x1="778" y1="100" x2="808" y2="100"/>
+    <line x1="214" y1="170" x2="214" y2="190"/>
+    <line x1="986" y1="170" x2="986" y2="190"/>
+    <line x1="584" y1="260" x2="616" y2="260"/>
+  </g>
+  <!-- Pulsing data packet along connectors -->
+  <circle cx="392" cy="100" r="2.5" fill="#7DD3FC">
+    <animate attributeName="cx" values="392;422;392" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="778" cy="100" r="2.5" fill="#7DD3FC">
+    <animate attributeName="cx" values="778;808;778" dur="3.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="584" cy="260" r="2.5" fill="#38BDF8">
+    <animate attributeName="cx" values="584;616;584" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
   <!-- Row 1: 3 cards -->
   <g class="tc-card" style="animation-delay:.1s" transform="translate(36 30)">
     <rect width="356" height="140" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
     <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#38BDF8">LANGUAGES</text>
     <text class="tc-serif" x="22" y="68" font-size="22" font-weight="300" fill="#F8FAFC">PHP · JavaScript</text>
     <text class="tc-serif" x="22" y="96" font-size="22" font-weight="300" fill="#BAE6FD">TypeScript · Python</text>
@@ -29,6 +48,7 @@
 
   <g class="tc-card" style="animation-delay:.2s" transform="translate(422 30)">
     <rect width="356" height="140" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#60A5FA"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin=".6s" repeatCount="indefinite"/></circle>
     <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#60A5FA">FRAMEWORKS &amp; LIBRARIES</text>
     <text class="tc-serif" x="22" y="68" font-size="22" font-weight="300" fill="#F8FAFC">Laravel · Express.js</text>
     <text class="tc-serif" x="22" y="96" font-size="22" font-weight="300" fill="#BAE6FD">React · Vue.js · Inertia.js</text>
@@ -37,6 +57,7 @@
 
   <g class="tc-card" style="animation-delay:.3s" transform="translate(808 30)">
     <rect width="356" height="140" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#7DD3FC"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
     <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#7DD3FC">DATABASES &amp; CACHE</text>
     <text class="tc-serif" x="22" y="68" font-size="22" font-weight="300" fill="#F8FAFC">MySQL · PostgreSQL</text>
     <text class="tc-serif" x="22" y="96" font-size="22" font-weight="300" fill="#BAE6FD">MongoDB · Redis</text>
@@ -46,6 +67,7 @@
   <!-- Row 2: 2 wider cards -->
   <g class="tc-card" style="animation-delay:.4s" transform="translate(36 190)">
     <rect width="548" height="140" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="522" cy="26" r="3" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></circle>
     <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#38BDF8">CLOUD — AWS INFRASTRUCTURE</text>
     <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#F8FAFC">EC2 · S3 · RDS · Lambda</text>
     <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#BAE6FD">Route 53 · CloudWatch · IAM</text>
@@ -54,6 +76,7 @@
 
   <g class="tc-card" style="animation-delay:.5s" transform="translate(616 190)">
     <rect width="548" height="140" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="522" cy="26" r="3" fill="#60A5FA"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="2.4s" repeatCount="indefinite"/></circle>
     <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#60A5FA">REALTIME, TOOLS &amp; PRACTICES</text>
     <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#F8FAFC">Node.js · Socket.IO · REST APIs</text>
     <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#BAE6FD">Docker · Linux · Git · TDD</text>
