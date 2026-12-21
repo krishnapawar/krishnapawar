@@ -1,5 +1,5 @@
 <a href="https://github.com/krishnapawar">
-  <img src="assets/hero-portrait.svg" width="100%" alt="Krishna Pawar — Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI). 5+ years shipping production GenAI, multi-tenant SaaS, and real-time systems.">
+  <img src="assets/hero-v2.svg" width="100%" alt="Krishna Pawar — Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI). 5+ years shipping production GenAI, multi-tenant SaaS, and real-time systems.">
 </a>
 
 <p align="center">
