@@ -1,5 +1,5 @@
-﻿<a href="https://github.com/krishnapawar">
-  <img src="assets/hero-banner.svg" width="100%" alt="Krishna Pawar â€” Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI). 5+ years shipping production GenAI, multi-tenant SaaS, and real-time systems.">
+<a href="https://github.com/krishnapawar">
+  <img src="assets/hero-banner.svg" width="100%" alt="Krishna Pawar — Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI). 5+ years shipping production GenAI, multi-tenant SaaS, and real-time systems.">
 </a>
 
 <p align="center">
@@ -16,29 +16,29 @@
 </p>
 
 <p align="center">
-  <a href="#about"><code>01 About</code></a> Â·
-  <a href="#impact"><code>02 Impact</code></a> Â·
-  <a href="#work"><code>03 Selected Work</code></a> Â·
-  <a href="#open-source"><code>04 Open Source</code></a> Â·
-  <a href="#toolkit"><code>05 Toolkit</code></a> Â·
-  <a href="#experience"><code>06 Experience</code></a> Â·
-  <a href="#github-pulse"><code>07 Pulse</code></a> Â·
-  <a href="#education"><code>08 Education</code></a> Â·
+  <a href="#about"><code>01 About</code></a> ·
+  <a href="#impact"><code>02 Impact</code></a> ·
+  <a href="#work"><code>03 Selected Work</code></a> ·
+  <a href="#open-source"><code>04 Open Source</code></a> ·
+  <a href="#toolkit"><code>05 Toolkit</code></a> ·
+  <a href="#experience"><code>06 Experience</code></a> ·
+  <a href="#github-pulse"><code>07 Pulse</code></a> ·
+  <a href="#education"><code>08 Education</code></a> ·
   <a href="#connect"><code>09 Connect</code></a>
 </p>
 
 ---
 
 <a name="about"></a>
-<img src="assets/title-about.svg" width="100%" alt="01 About â€” Hello, I'm Krishna.">
+<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Krishna.">
 <img src="assets/about-intro.svg" width="100%" alt="About Krishna Pawar: Full Stack Developer (Senior) with 5+ years of experience across Healthcare, Logistics, Fintech, Gaming & GenAI.">
 
 <a name="impact"></a>
-<img src="assets/title-impact.svg" width="100%" alt="02 Impact & Scale â€” Proof, in production.">
+<img src="assets/title-impact.svg" width="100%" alt="02 Impact & Scale — Proof, in production.">
 <img src="assets/impact-metrics.svg" width="100%" alt="Metrics: ~40% faster API response times, 5+ live SaaS & GenAI products, 100+ concurrent Socket.IO players, 4 published NPM packages.">
 
 <a name="work"></a>
-<img src="assets/title-work.svg" width="100%" alt="03 Selected Work â€” Products, not assignments.">
+<img src="assets/title-work.svg" width="100%" alt="03 Selected Work — Products, not assignments.">
 
 <img src="assets/project-bambiniti.svg" width="100%" alt="Bambiniti: AI-Powered Pediatric Wellness Platform built with React.js (Next.js), Python (FastAPI), PostgreSQL, OpenAI API, RAG, RSA-512.">
 
@@ -78,21 +78,21 @@
 </p>
 
 <details>
-  <summary>ðŸš€ <b>Click to expand: More live production projects (7+ shipped platforms)</b></summary>
+  <summary>🚀 <b>Click to expand: More live production projects (7+ shipped platforms)</b></summary>
   <br>
   <ul>
-    <li><b>Fretbox</b> â€” Hostel management system (<code>Laravel Â· Angular</code>)</li>
-    <li><b>Abhyas Series</b> â€” Online exam portal for CA/CS/CMA (<code>Laravel</code>)</li>
-    <li><b>fasttestseries.com</b> â€” LMS e-learning platform (<code>Laravel 8 Â· Blade</code>)</li>
-    <li><b>savvix.io</b> â€” Crypto trading &amp; portfolio platform (<code>Laravel 8 Â· Blade</code>)</li>
-    <li><b>mywebspeaker.com</b> â€” Event organizer &amp; management system (<code>Laravel 8 Â· Blade</code>)</li>
-    <li><b>torquemotors.in</b> â€” Online garage &amp; vehicle service management (<code>Laravel 8 Â· Blade</code>)</li>
-    <li><b>ludo.colormall.in</b> â€” Online multiplayer Ludo gaming platform (<code>Core PHP Â· Vue.js</code>)</li>
+    <li><b>Fretbox</b> — Hostel management system (<code>Laravel · Angular</code>)</li>
+    <li><b>Abhyas Series</b> — Online exam portal for CA/CS/CMA (<code>Laravel</code>)</li>
+    <li><b>fasttestseries.com</b> — LMS e-learning platform (<code>Laravel 8 · Blade</code>)</li>
+    <li><b>savvix.io</b> — Crypto trading &amp; portfolio platform (<code>Laravel 8 · Blade</code>)</li>
+    <li><b>mywebspeaker.com</b> — Event organizer &amp; management system (<code>Laravel 8 · Blade</code>)</li>
+    <li><b>torquemotors.in</b> — Online garage &amp; vehicle service management (<code>Laravel 8 · Blade</code>)</li>
+    <li><b>ludo.colormall.in</b> — Online multiplayer Ludo gaming platform (<code>Core PHP · Vue.js</code>)</li>
   </ul>
 </details>
 
 <a name="open-source"></a>
-<img src="assets/title-packages.svg" width="100%" alt="04 Open Source â€” Utilities, shipped to NPM.">
+<img src="assets/title-packages.svg" width="100%" alt="04 Open Source — Utilities, shipped to NPM.">
 <img src="assets/npm-packages.svg" width="100%" alt="4 Published NPM packages: kp-mysql-models, date-time-slots, validator-helper, and node-simple-scaffold.">
 <p align="center">
   <a href="https://www.npmjs.com/package/@krishnapawar/kp-mysql-models"><img src="https://img.shields.io/npm/v/@krishnapawar/kp-mysql-models?style=for-the-badge&label=kp-mysql-models&labelColor=0B1426&color=075985&logo=npm&logoColor=F0F9FF" alt="kp-mysql-models on NPM"></a>
@@ -102,7 +102,7 @@
 </p>
 
 <details>
-  <summary>ðŸ“¦ <b>Click to expand: Quick install commands for my 4 NPM packages</b></summary>
+  <summary>📦 <b>Click to expand: Quick install commands for my 4 NPM packages</b></summary>
   <br>
 
 ```bash
@@ -122,25 +122,25 @@ npx node-simple-scaffold
 </details>
 
 <a name="toolkit"></a>
-<img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit â€” The tools I reach for.">
+<img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/tech-constellation.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, Python, PHP, Node.js, Express, FastAPI, Laravel, React, Next.js, Vue.js, GenAI, RAG, OpenAI, Claude, PostgreSQL, MySQL, MongoDB, RSA-512, AWS, Docker, CI/CD, TDD.">
 
 <a name="experience"></a>
-<img src="assets/title-experience.svg" width="100%" alt="06 Experience â€” 5+ years in production.">
-<img src="assets/experience-cards.svg" width="100%" alt="Work experience: Full Stack Developer (Senior) at Web N Soft Solution (Jun 2022â€“Present), Full Stack Web Developer at FODUU Design & Development (Jul 2021â€“Jun 2022), Web Developer Intern at Pahal Techno Vision (2018).">
+<img src="assets/title-experience.svg" width="100%" alt="06 Experience — 5+ years in production.">
+<img src="assets/experience-cards.svg" width="100%" alt="Work experience: Full Stack Developer (Senior) at Web N Soft Solution (Jun 2022–Present), Full Stack Web Developer at FODUU Design & Development (Jul 2021–Jun 2022), Web Developer Intern at Pahal Techno Vision (2018).">
 
 <details>
-  <summary>ðŸ” <b>Click to expand: Engineering highlights &amp; architecture impact</b></summary>
+  <summary>🔍 <b>Click to expand: Engineering highlights &amp; architecture impact</b></summary>
   <br>
   <ul>
-    <li><b>Web N Soft Solution</b> (<code>Jun 2022 â€“ Present</code>) â€” Led backend architecture for 5+ live SaaS &amp; AI-driven products; engineered RAG pipelines (FastAPI + OpenAI + PostgreSQL); built a real-time crash multiplier game engine (100+ concurrent players via Socket.IO); architected domain-isolated multi-tenant SaaS; reduced API response times by ~40%.</li>
-    <li><b>FODUU Design &amp; Development</b> (<code>Jul 2021 â€“ Jun 2022</code>) â€” Built custom CRM, LMS &amp; eCommerce platforms serving 10+ clients using backend MVC frameworks and Vue.js; improved performance via SQL optimization, eager loading &amp; modular refactoring.</li>
-    <li><b>Pahal Techno Vision</b> (<code>2018</code>) â€” Built responsive business websites and assisted with client requirements &amp; backend integration.</li>
+    <li><b>Web N Soft Solution</b> (<code>Jun 2022 – Present</code>) — Led backend architecture for 5+ live SaaS &amp; AI-driven products; engineered RAG pipelines (FastAPI + OpenAI + PostgreSQL); built a real-time crash multiplier game engine (100+ concurrent players via Socket.IO); architected domain-isolated multi-tenant SaaS; reduced API response times by ~40%.</li>
+    <li><b>FODUU Design &amp; Development</b> (<code>Jul 2021 – Jun 2022</code>) — Built custom CRM, LMS &amp; eCommerce platforms serving 10+ clients using backend MVC frameworks and Vue.js; improved performance via SQL optimization, eager loading &amp; modular refactoring.</li>
+    <li><b>Pahal Techno Vision</b> (<code>2018</code>) — Built responsive business websites and assisted with client requirements &amp; backend integration.</li>
   </ul>
 </details>
 
 <a name="github-pulse"></a>
-<img src="assets/title-stats.svg" width="100%" alt="07 GitHub Pulse â€” Commits and consistency.">
+<img src="assets/title-stats.svg" width="100%" alt="07 GitHub Pulse — Commits and consistency.">
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=krishnapawar&hide_border=true&border_radius=16&background=0B1426&ring=38BDF8&fire=38BDF8&currStreakLabel=7DD3FC&sideLabels=94A3B8&currStreakNum=F0F9FF&sideNums=F0F9FF&dates=64748B" height="175" alt="GitHub streak stats for krishnapawar">
@@ -150,11 +150,11 @@ npx node-simple-scaffold
 </p>
 
 <a name="education"></a>
-<img src="assets/title-education.svg" width="100%" alt="08 Education â€” Academic foundation.">
-<img src="assets/education.svg" width="100%" alt="Education: M.Tech CSE at Swami Vivekanand Institute, Indore (2021â€“2023) and B.E. Computer Science at Malwa Institute of Technology, Indore (2014â€“2018).">
+<img src="assets/title-education.svg" width="100%" alt="08 Education — Academic foundation.">
+<img src="assets/education.svg" width="100%" alt="Education: M.Tech CSE at Swami Vivekanand Institute, Indore (2021–2023) and B.E. Computer Science at Malwa Institute of Technology, Indore (2014–2018).">
 
 <a name="connect"></a>
-<img src="assets/title-connect.svg" width="100%" alt="09 Connect â€” Let's build something scalable.">
+<img src="assets/title-connect.svg" width="100%" alt="09 Connect — Let's build something scalable.">
 <p align="center">
   <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
   <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=linkedin" alt="LinkedIn profile"></a>
@@ -164,5 +164,5 @@ npx node-simple-scaffold
 </p>
 
 <a href="https://github.com/krishnapawar">
-  <img src="assets/footer-signature.svg" width="100%" alt="Krishna Pawar â€” First, solve the problem. Then, write the code.">
+  <img src="assets/footer-signature.svg" width="100%" alt="Krishna Pawar — First, solve the problem. Then, write the code.">
 </a>

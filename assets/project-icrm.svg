@@ -1,5 +1,5 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="p6-t p6-d">
-  <title id="p6-t">ICRM Online â€” Cloud-Based Medical CRM &amp; Practice Management</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="p6-t p6-d">
+  <title id="p6-t">ICRM Online — Cloud-Based Medical CRM &amp; Practice Management</title>
   <desc id="p6-d">Senior Lead Developer. Laravel, Vue.js, MySQL, Socket.IO, AWS (EC2, RDS, S3). Multi-tenant medical CRM for clinics and hospitals with real-time chat and push notifications.</desc>
   <defs>
     <linearGradient id="p6-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#050B16"/></linearGradient>
@@ -15,16 +15,16 @@
   <rect x=".5" y=".5" width="1199" height="229" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".22"/>
   <rect x="0" y="24" width="4" height="182" rx="2" fill="#38BDF8"/>
 
-  <text class="p-mono" x="40" y="46" font-size="11" letter-spacing="2.2" fill="#38BDF8">LARAVEL Â· MULTI-TENANT MEDICAL CRM Â· SENIOR LEAD DEVELOPER</text>
-  <text class="p-serif" x="40" y="88" font-size="34" font-weight="300" fill="#F0F9FF">ICRM Online <tspan font-style="italic" font-size="24" fill="#7DD3FC">â€” Cloud Practice Management</tspan></text>
+  <text class="p-mono" x="40" y="46" font-size="11" letter-spacing="2.2" fill="#38BDF8">LARAVEL · MULTI-TENANT MEDICAL CRM · SENIOR LEAD DEVELOPER</text>
+  <text class="p-serif" x="40" y="88" font-size="34" font-weight="300" fill="#F0F9FF">ICRM Online <tspan font-style="italic" font-size="24" fill="#7DD3FC">— Cloud Practice Management</tspan></text>
   <text class="p-sans" x="40" y="124" font-size="14.5" fill="#94A3B8">Architected a multi-tenant medical CRM for clinics &amp; hospitals: patient records, appointment scheduling, lead tracking,</text>
-  <text class="p-sans" x="40" y="146" font-size="14.5" fill="#94A3B8">billing, and real-time chat/notifications via Socket.IO â€” deployed &amp; managed on AWS EC2, RDS, and S3.</text>
+  <text class="p-sans" x="40" y="146" font-size="14.5" fill="#94A3B8">billing, and real-time chat/notifications via Socket.IO — deployed &amp; managed on AWS EC2, RDS, and S3.</text>
 
   <g transform="translate(40 172)">
     <rect width="106" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="53" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">Laravel</text>
     <rect x="118" width="96" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="166" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">Vue.js</text>
     <rect x="226" width="90" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="271" y="18" text-anchor="middle" font-size="11" fill="#38BDF8">MySQL</text>
     <rect x="328" width="118" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="387" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">Socket.IO</text>
-    <rect x="458" width="146" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="531" y="18" text-anchor="middle" font-size="11" fill="#94A3B8">AWS EC2 Â· RDS Â· S3</text>
+    <rect x="458" width="146" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="531" y="18" text-anchor="middle" font-size="11" fill="#94A3B8">AWS EC2 · RDS · S3</text>
   </g>
 </svg>

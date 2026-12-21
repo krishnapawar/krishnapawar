@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="np-t np-d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="np-t np-d">
   <title id="np-t">Published NPM Packages by Krishna Pawar</title>
   <desc id="np-d">4 published NPM packages: kp-mysql-models, date-time-slots, validator-helper, and node-simple-scaffold.</desc>
   <defs>
@@ -22,7 +22,7 @@
   <g class="np-card" style="animation-delay:.1s" transform="translate(36 28)">
     <rect width="548" height="152" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".26"/>
     <rect x="0" y="0" width="548" height="3" rx="1.5" fill="#38BDF8"/>
-    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#38BDF8">01 Â· PROMISE-BASED MYSQL ORM</text>
+    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#38BDF8">01 · PROMISE-BASED MYSQL ORM</text>
     <text class="np-serif" x="24" y="62" font-size="24" font-weight="300" fill="#F0F9FF">kp-mysql-models</text>
     <text class="np-sans" x="24" y="90" font-size="13" fill="#94A3B8">Model CRUD, chainable where/join/pagination, soft deletes &amp; nested eager loading.</text>
     <rect x="24" y="108" width="500" height="28" rx="6" fill="#050B16" stroke="#38BDF8" stroke-opacity=".18"/>
@@ -33,7 +33,7 @@
   <g class="np-card" style="animation-delay:.2s" transform="translate(616 28)">
     <rect width="548" height="152" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".26"/>
     <rect x="0" y="0" width="548" height="3" rx="1.5" fill="#7DD3FC"/>
-    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">02 Â· TIME-SLOT GENERATION LIBRARY</text>
+    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">02 · TIME-SLOT GENERATION LIBRARY</text>
     <text class="np-serif" x="24" y="62" font-size="24" font-weight="300" fill="#F0F9FF">date-time-slots</text>
     <text class="np-sans" x="24" y="90" font-size="13" fill="#94A3B8">Builds slots from start/end/duration, 12/24h conversion, today-filter &amp; blocked slots.</text>
     <rect x="24" y="108" width="500" height="28" rx="6" fill="#050B16" stroke="#38BDF8" stroke-opacity=".18"/>
@@ -44,7 +44,7 @@
   <g class="np-card" style="animation-delay:.3s" transform="translate(36 200)">
     <rect width="548" height="152" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".26"/>
     <rect x="0" y="0" width="548" height="3" rx="1.5" fill="#7DD3FC"/>
-    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">03 Â· UNIVERSAL VALIDATION LIBRARY</text>
+    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">03 · UNIVERSAL VALIDATION LIBRARY</text>
     <text class="np-serif" x="24" y="62" font-size="24" font-weight="300" fill="#F0F9FF">validator-helper</text>
     <text class="np-sans" x="24" y="90" font-size="13" fill="#94A3B8">Lightweight rules for Node.js, React &amp; Vue: email, phone, length, date &amp; regex.</text>
     <rect x="24" y="108" width="500" height="28" rx="6" fill="#050B16" stroke="#38BDF8" stroke-opacity=".18"/>
@@ -55,7 +55,7 @@
   <g class="np-card" style="animation-delay:.4s" transform="translate(616 200)">
     <rect width="548" height="152" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".26"/>
     <rect x="0" y="0" width="548" height="3" rx="1.5" fill="#0369A1"/>
-    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">04 Â· NODE.JS CLI SCAFFOLDING</text>
+    <text class="np-mono" x="24" y="30" font-size="10.5" letter-spacing="2" fill="#7DD3FC">04 · NODE.JS CLI SCAFFOLDING</text>
     <text class="np-serif" x="24" y="62" font-size="24" font-weight="300" fill="#F0F9FF">node-simple-scaffold</text>
     <text class="np-sans" x="24" y="90" font-size="13" fill="#94A3B8">CLI utility generating clean project boilerplate to accelerate backend setup.</text>
     <rect x="24" y="108" width="500" height="28" rx="6" fill="#050B16" stroke="#38BDF8" stroke-opacity=".18"/>
