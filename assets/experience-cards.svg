@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="ex-t ex-d">
   <title id="ex-t">Work Experience — Krishna Pawar</title>
-  <desc id="ex-d">Software Developer at Web N Soft Solution (Jun 2022 – Present), PHP Laravel Developer at FODUU Design and Development (Jul 2021 – Jun 2022), Web Developer Intern at Pahal Techno Vision (2018).</desc>
+  <desc id="ex-d">Full Stack Developer (Senior) at Web N Soft Solution (Jun 2022 – Present), Full Stack Web Developer at FODUU Design and Development (Jul 2021 – Jun 2022), Web Developer Intern at Pahal Techno Vision (2018).</desc>
   <defs>
     <linearGradient id="ex-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1524"/><stop offset="1" stop-color="#070B13"/></linearGradient>
     <radialGradient id="ex-glow" cx="15%" cy="25%" r="65%"><stop offset="0" stop-color="#1D4ED8" stop-opacity=".35"/><stop offset="1" stop-color="#0D1524" stop-opacity="0"/></radialGradient>
@@ -18,10 +18,8 @@
   <rect width="1200" height="370" rx="20" fill="url(#ex-glow)"/>
   <rect x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
 
-  <!-- Vertical timeline rail -->
   <line x1="68" y1="54" x2="68" y2="316" stroke="#38BDF8" stroke-opacity=".28" stroke-width="1.5"/>
 
-  <!-- Role 1 -->
   <g class="ex-card" style="animation-delay:.15s">
     <circle cx="68" cy="70" r="6" fill="#34D399"/>
     <circle cx="68" cy="70" r="11" fill="none" stroke="#34D399" stroke-opacity=".4">
@@ -31,27 +29,25 @@
     <rect x="96" y="34" width="1064" height="96" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".26"/>
     <rect x="96" y="34" width="4" height="96" rx="2" fill="#38BDF8"/>
     <text class="ex-mono" x="122" y="60" font-size="11" letter-spacing="1.8" fill="#38BDF8">JUN 2022 – PRESENT · INDORE</text>
-    <text class="ex-serif" x="122" y="88" font-size="23" font-weight="300" fill="#F8FAFC">Software Developer <tspan font-style="italic" fill="#BAE6FD">— Web N Soft Solution</tspan></text>
-    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#94A3B8">Scalable applications with Node.js, Laravel &amp; Vue.js · gaming &amp; e-learning platforms · AWS (S3, EC2, Route 53, RDS)</text>
+    <text class="ex-serif" x="122" y="88" font-size="23" font-weight="300" fill="#F8FAFC">Full Stack Developer (Senior) <tspan font-style="italic" fill="#BAE6FD">— Web N Soft Solution</tspan></text>
+    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#94A3B8">Led 5+ live SaaS &amp; GenAI (RAG) products · ~40% API latency reduction · 100+ concurrent Socket.IO engine · Full AWS stack</text>
   </g>
 
-  <!-- Role 2 -->
   <g class="ex-card" style="animation-delay:.35s">
     <circle cx="68" cy="190" r="5" fill="#38BDF8"/>
     <rect x="96" y="148" width="1064" height="96" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".2"/>
     <rect x="96" y="148" width="4" height="96" rx="2" fill="#60A5FA"/>
     <text class="ex-mono" x="122" y="174" font-size="11" letter-spacing="1.8" fill="#7DD3FC">JUL 2021 – JUN 2022 · INDORE</text>
-    <text class="ex-serif" x="122" y="202" font-size="23" font-weight="300" fill="#F8FAFC">PHP Laravel Developer <tspan font-style="italic" fill="#BAE6FD">— FODUU Design &amp; Development</tspan></text>
-    <text class="ex-sans" x="122" y="227" font-size="13.5" fill="#94A3B8">Custom CRM, LMS &amp; eCommerce platforms in Laravel · Vue.js frontends · database &amp; performance optimization</text>
+    <text class="ex-serif" x="122" y="202" font-size="23" font-weight="300" fill="#F8FAFC">Full Stack Web Developer <tspan font-style="italic" fill="#BAE6FD">— FODUU Design &amp; Development</tspan></text>
+    <text class="ex-sans" x="122" y="227" font-size="13.5" fill="#94A3B8">Custom CRM, LMS &amp; eCommerce systems for 10+ clients · SQL query optimization · reusable Vue.js component libraries</text>
   </g>
 
-  <!-- Role 3 -->
   <g class="ex-card" style="animation-delay:.55s">
     <circle cx="68" cy="304" r="5" fill="#1D4ED8"/>
     <rect x="96" y="262" width="1064" height="82" rx="14" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".16"/>
     <rect x="96" y="262" width="4" height="82" rx="2" fill="#1D4ED8"/>
     <text class="ex-mono" x="122" y="286" font-size="11" letter-spacing="1.8" fill="#94A3B8">2018 · INDORE</text>
     <text class="ex-serif" x="122" y="312" font-size="21" font-weight="300" fill="#F8FAFC">Web Developer Intern <tspan font-style="italic" fill="#93C5FD">— Pahal Techno Vision</tspan></text>
-    <text class="ex-sans" x="122" y="333" font-size="13" fill="#94A3B8">Small business websites &amp; dynamic web modules in Core PHP</text>
+    <text class="ex-sans" x="122" y="333" font-size="13" fill="#94A3B8">Responsive business websites, client requirement gathering &amp; backend integration</text>
   </g>
 </svg>

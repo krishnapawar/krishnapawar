@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .tt-in { animation: none; } .tt-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="tt-in">
-    <text class="tt-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">04</tspan>   TOOLKIT</text>
+    <text class="tt-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">05</tspan>   TOOLKIT</text>
   </g>
   <g class="tt-in tt-d2">
     <text class="tt-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">The tools <tspan font-style="italic" fill="url(#tt-sheen)">I reach for.</tspan></text>

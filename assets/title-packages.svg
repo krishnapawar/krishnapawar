@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .tp-in { animation: none; } .tp-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="tp-in">
-    <text class="tp-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">03</tspan>   OPEN SOURCE</text>
+    <text class="tp-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">04</tspan>   OPEN SOURCE</text>
   </g>
   <g class="tp-in tp-d2">
     <text class="tp-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">Utilities, <tspan font-style="italic" fill="url(#tp-sheen)">shipped to NPM.</tspan></text>

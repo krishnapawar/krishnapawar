@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .te-in { animation: none; } .te-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="te-in">
-    <text class="te-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">02</tspan>   EXPERIENCE</text>
+    <text class="te-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">06</tspan>   EXPERIENCE</text>
   </g>
   <g class="te-in te-d2">
     <text class="te-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">4+ years <tspan font-style="italic" fill="url(#te-sheen)">in production.</tspan></text>

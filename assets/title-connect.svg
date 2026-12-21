@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .tc2-in { animation: none; } .tc2-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="tc2-in">
-    <text class="tc2-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">07</tspan>   CONNECT</text>
+    <text class="tc2-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">09</tspan>   CONNECT</text>
   </g>
   <g class="tc2-in tc2-d2">
     <text class="tc2-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">Let&#x27;s build <tspan font-style="italic" fill="url(#tc2-sheen)">something scalable.</tspan></text>

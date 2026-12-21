@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .ted-in { animation: none; } .ted-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="ted-in">
-    <text class="ted-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">06</tspan>   EDUCATION</text>
+    <text class="ted-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">08</tspan>   EDUCATION</text>
   </g>
   <g class="ted-in ted-d2">
     <text class="ted-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">Academic <tspan font-style="italic" fill="url(#ted-sheen)">foundation.</tspan></text>

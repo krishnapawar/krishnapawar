@@ -20,7 +20,7 @@
     @media (prefers-reduced-motion: reduce) { .ts-in { animation: none; } .ts-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
   <g class="ts-in">
-    <text class="ts-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">05</tspan>   GITHUB PULSE</text>
+    <text class="ts-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">07</tspan>   GITHUB PULSE</text>
   </g>
   <g class="ts-in ts-d2">
     <text class="ts-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F8FAFC">Commits &amp; <tspan font-style="italic" fill="url(#ts-sheen)">consistency.</tspan></text>
