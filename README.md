@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&lines=5%2B+years+shipping+GenAI%2C+SaaS+%26+Real-Time+Systems+%F0%9F%9A%80;Node.js+%7C+React.js+(Next.js)+%7C+Python+(FastAPI)+%7C+AWS;RAG+Pipelines+(OpenAI+%2F+Claude)+%26+RSA-512+Security;Author+of+4+Published+NPM+Packages+%F0%9F%93%A6" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=1D4ED8&center=true&vCenter=true&width=760&lines=5%2B+years+shipping+GenAI%2C+SaaS+%26+Real-Time+Systems+%F0%9F%9A%80;Node.js+%7C+React.js+(Next.js)+%7C+Python+(FastAPI)+%7C+AWS;RAG+Pipelines+(OpenAI+%2F+Claude)+%26+RSA-512+Security;Author+of+4+Published+NPM+Packages+%F0%9F%93%A6" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -142,15 +142,6 @@ npx node-simple-scaffold
 <img src="assets/title-stats.svg" width="100%" alt="07 GitHub Pulse — Commits and consistency.">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krishnapawar/krishnapawar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake eating GitHub contributions">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnapawar&bg_color=0D1524&color=7DD3FC&line=38BDF8&point=BAE6FD&area=true&area_color=1D4ED8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishnapawar&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=0D1524&title_color=BAE6FD&text_color=94A3B8&icon_color=38BDF8&count_private=true&include_all_commits=true&custom_title=GitHub%20at%20a%20glance" height="175" alt="GitHub stats for krishnapawar">
   <img src="https://streak-stats.demolab.com?user=krishnapawar&hide_border=true&border_radius=16&background=0D1524&ring=38BDF8&fire=38BDF8&currStreakLabel=BAE6FD&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" height="175" alt="GitHub streak stats for krishnapawar">
 </p>
 <p align="center">
