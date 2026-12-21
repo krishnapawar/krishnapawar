@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Krishna Pawar — Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI)</title>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Krishna Pawar â€” Full Stack Developer (Senior), Node.js, React.js and Python (FastAPI)</title>
   <desc id="hero-desc">5+ years delivering production-grade web and mobile applications across healthcare, logistics, fintech, gaming, and GenAI. Based in Indore, India.</desc>
 
   <defs>
     <radialGradient id="hero-bg" cx="72%" cy="38%" r="82%">
-      <stop offset="0" stop-color="#13233F"/>
-      <stop offset=".55" stop-color="#0D1524"/>
-      <stop offset="1" stop-color="#070B13"/>
+      <stop offset="0" stop-color="#241D12"/>
+      <stop offset=".55" stop-color="#14120F"/>
+      <stop offset="1" stop-color="#0A0908"/>
     </radialGradient>
     <radialGradient id="hero-glow-a" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#1D4ED8" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#B45309" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="hero-glow-b" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F59E0B" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="hero-name-grad" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="520" y2="0">
-      <stop offset="0" stop-color="#F8FAFC"/>
-      <stop offset=".55" stop-color="#BAE6FD"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+      <stop offset="0" stop-color="#FFFBEB"/>
+      <stop offset=".55" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
     </linearGradient>
     <linearGradient id="hero-sheen" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="-40" y2="0">
-      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFBEB" stop-opacity="0"/>
       <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFBEB" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;760 0;760 0" keyTimes="0;.35;1" dur="7s" begin="2s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="hero-rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset=".2" stop-color="#BAE6FD"/>
-      <stop offset=".75" stop-color="#1D4ED8"/>
-      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#FDE68A"/>
+      <stop offset=".75" stop-color="#B45309"/>
+      <stop offset="1" stop-color="#B45309" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hero-frame-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#BAE6FD"/>
-      <stop offset=".5" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#1D4ED8"/>
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset=".5" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#B45309"/>
     </linearGradient>
     <linearGradient id="hero-scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#38BDF8" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#F59E0B" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
     </linearGradient>
     <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#38BDF8" stroke-opacity=".07" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#F59E0B" stroke-opacity=".07" stroke-width="1"/>
     </pattern>
     <radialGradient id="hero-grid-fade" cx="68%" cy="45%" r="55%">
       <stop offset="0" stop-color="#fff"/>
@@ -88,7 +88,7 @@
     </circle>
     <circle cx="240" cy="110" r="260" fill="url(#hero-glow-b)"/>
 
-    <g fill="#7DD3FC" opacity=".6">
+    <g fill="#FCD34D" opacity=".6">
       <circle cx="760" cy="420" r="1.4"><animate attributeName="cy" values="450;40" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="11s" repeatCount="indefinite"/></circle>
       <circle cx="830" cy="390" r="1.1"><animate attributeName="cy" values="450;60" dur="9s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="9s" begin="2s" repeatCount="indefinite"/></circle>
       <circle cx="1110" cy="410" r="1.5"><animate attributeName="cy" values="450;50" dur="10s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.75;0" dur="10s" begin="1s" repeatCount="indefinite"/></circle>
@@ -97,24 +97,24 @@
 
     <g class="hero-fade d2">
       <g class="hero-orbit">
-        <circle cx="965" cy="230" r="154" fill="none" stroke="#38BDF8" stroke-opacity=".22" stroke-width="1" stroke-dasharray="6 10"/>
-        <circle cx="965" cy="76" r="4.5" fill="#BAE6FD"/>
-        <circle cx="1119" cy="230" r="3" fill="#38BDF8"/>
+        <circle cx="965" cy="230" r="154" fill="none" stroke="#F59E0B" stroke-opacity=".22" stroke-width="1" stroke-dasharray="6 10"/>
+        <circle cx="965" cy="76" r="4.5" fill="#FDE68A"/>
+        <circle cx="1119" cy="230" r="3" fill="#F59E0B"/>
       </g>
       <g class="hero-orbit-rev">
-        <circle cx="965" cy="230" r="118" fill="none" stroke="#60A5FA" stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 8"/>
-        <circle cx="847" cy="230" r="3.5" fill="#60A5FA"/>
+        <circle cx="965" cy="230" r="118" fill="none" stroke="#FBBF24" stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 8"/>
+        <circle cx="847" cy="230" r="3.5" fill="#FBBF24"/>
         <circle cx="1083" cy="230" r="2.5" fill="#34D399"/>
       </g>
-      <path d="M875 350 V200 A90 90 0 0 1 1055 200 V350 Z" fill="#0D1524" fill-opacity=".88" stroke="url(#hero-frame-grad)" stroke-width="1.5"/>
+      <path d="M875 350 V200 A90 90 0 0 1 1055 200 V350 Z" fill="#14120F" fill-opacity=".88" stroke="url(#hero-frame-grad)" stroke-width="1.5"/>
       <g clip-path="url(#hero-arch-clip)">
         <rect x="875" y="110" width="180" height="44" fill="url(#hero-scan)">
           <animate attributeName="y" values="80;360;80" dur="6.5s" repeatCount="indefinite"/>
         </rect>
       </g>
-      <path d="M887 338 V204 A78 78 0 0 1 1043 204 V338 Z" fill="none" stroke="#38BDF8" stroke-opacity=".18" stroke-width="1"/>
+      <path d="M887 338 V204 A78 78 0 0 1 1043 204 V338 Z" fill="none" stroke="#F59E0B" stroke-opacity=".18" stroke-width="1"/>
       <text class="hero-serif" x="965" y="254" text-anchor="middle" font-size="68" font-style="italic" font-weight="300" fill="url(#hero-name-grad)">KP</text>
-      <text class="hero-mono" x="965" y="294" text-anchor="middle" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">SENIOR LEAD · INDORE</text>
+      <text class="hero-mono" x="965" y="294" text-anchor="middle" font-size="10.5" letter-spacing="2.6" fill="#A8A29E">SENIOR LEAD Â· INDORE</text>
       <circle cx="965" cy="316" r="3" fill="#34D399">
         <animate attributeName="r" values="2.5;4.5;2.5" dur="2.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/>
@@ -125,7 +125,7 @@
       <circle cx="68" cy="68" r="4" fill="#34D399">
         <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
       </circle>
-      <text class="hero-mono" x="84" y="72" font-size="12" letter-spacing="3" fill="#7DD3FC">FULL-STACK DEVELOPER (SENIOR) · GENAI &amp; SAAS ARCHITECT</text>
+      <text class="hero-mono" x="84" y="72" font-size="12" letter-spacing="3" fill="#FCD34D">FULL-STACK DEVELOPER (SENIOR) Â· GENAI &amp; SAAS ARCHITECT</text>
     </g>
 
     <g class="hero-rise d2">
@@ -134,37 +134,37 @@
     </g>
 
     <path class="hero-draw" d="M64 198 H700" stroke="url(#hero-rule)" stroke-width="1.2"/>
-    <circle cx="64" cy="198" r="4" fill="#BAE6FD" opacity="0">
+    <circle cx="64" cy="198" r="4" fill="#FDE68A" opacity="0">
       <animate attributeName="cx" values="64;700" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;0" keyTimes="0;.2;1" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
     </circle>
 
     <g class="hero-rise d3">
-      <text class="hero-serif" x="64" y="246" font-size="25" font-style="italic" fill="#E2E8F0">Shipping production GenAI, multi-tenant SaaS &amp; real-time systems.</text>
+      <text class="hero-serif" x="64" y="246" font-size="25" font-style="italic" fill="#FEF3C7">Shipping production GenAI, multi-tenant SaaS &amp; real-time systems.</text>
     </g>
 
     <g class="hero-rise d4">
-      <text class="hero-sans" x="64" y="294" font-size="15.5" fill="#94A3B8">5+ years across Healthcare, Logistics, Fintech &amp; Gaming with Node.js, React.js &amp; Python (FastAPI).</text>
-      <text class="hero-sans" x="64" y="320" font-size="15.5" fill="#94A3B8">Hands-on RAG, OpenAI &amp; Claude APIs · RSA-512 Security · AWS Cloud · Author of 4 NPM packages.</text>
+      <text class="hero-sans" x="64" y="294" font-size="15.5" fill="#A8A29E">5+ years across Healthcare, Logistics, Fintech &amp; Gaming with Node.js, React.js &amp; Python (FastAPI).</text>
+      <text class="hero-sans" x="64" y="320" font-size="15.5" fill="#A8A29E">Hands-on RAG, OpenAI &amp; Claude APIs Â· RSA-512 Security Â· AWS Cloud Â· Author of 4 NPM packages.</text>
     </g>
 
     <g class="hero-rise d5">
-      <rect x="64" y="362" width="166" height="36" rx="8" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/>
+      <rect x="64" y="362" width="166" height="36" rx="8" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/>
       <circle cx="84" cy="380" r="4" fill="#34D399">
         <animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <text class="hero-mono" x="98" y="384" font-size="11.5" letter-spacing="1.2" fill="#E2E8F0">5+ YRS EXPERIENCE</text>
+      <text class="hero-mono" x="98" y="384" font-size="11.5" letter-spacing="1.2" fill="#FEF3C7">5+ YRS EXPERIENCE</text>
 
-      <rect x="246" y="362" width="210" height="36" rx="8" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/>
-      <text class="hero-mono" x="264" y="384" font-size="11.5" letter-spacing="1.2" fill="#7DD3FC">GENAI · RAG · FASTAPI</text>
+      <rect x="246" y="362" width="210" height="36" rx="8" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/>
+      <text class="hero-mono" x="264" y="384" font-size="11.5" letter-spacing="1.2" fill="#FCD34D">GENAI Â· RAG Â· FASTAPI</text>
 
-      <rect x="472" y="362" width="164" height="36" rx="8" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/>
-      <text class="hero-mono" x="490" y="384" font-size="11.5" letter-spacing="1.2" fill="#BAE6FD">4 NPM PACKAGES</text>
+      <rect x="472" y="362" width="164" height="36" rx="8" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/>
+      <text class="hero-mono" x="490" y="384" font-size="11.5" letter-spacing="1.2" fill="#FDE68A">4 NPM PACKAGES</text>
 
-      <rect x="652" y="362" width="150" height="36" rx="8" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/>
-      <text class="hero-mono" x="670" y="384" font-size="11.5" letter-spacing="1.2" fill="#94A3B8">AWS · RSA-512</text>
+      <rect x="652" y="362" width="150" height="36" rx="8" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/>
+      <text class="hero-mono" x="670" y="384" font-size="11.5" letter-spacing="1.2" fill="#A8A29E">AWS Â· RSA-512</text>
     </g>
   </g>
 
-  <rect x=".5" y=".5" width="1199" height="459" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".2"/>
+  <rect x=".5" y=".5" width="1199" height="459" rx="19.5" fill="none" stroke="#F59E0B" stroke-opacity=".2"/>
 </svg>
