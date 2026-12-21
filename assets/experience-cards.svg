@@ -30,7 +30,7 @@
     <rect x="96" y="34" width="4" height="96" rx="2" fill="#38BDF8"/>
     <text class="ex-mono" x="122" y="60" font-size="11" letter-spacing="1.8" fill="#38BDF8">JUN 2022 – PRESENT · INDORE</text>
     <text class="ex-serif" x="122" y="88" font-size="23" font-weight="300" fill="#F8FAFC">Full Stack Developer (Senior) <tspan font-style="italic" fill="#BAE6FD">— Web N Soft Solution</tspan></text>
-    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#94A3B8">Led 5+ live SaaS &amp; GenAI (RAG) products · ~40% API latency reduction · 100+ concurrent Socket.IO engine · Full AWS stack</text>
+    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#94A3B8">Led 5+ SaaS &amp; GenAI products · multi-tenant (Vnail360, ICRM, Fretbox) · ~40% API speedup · 100+ concurrent Socket.IO</text>
   </g>
 
   <g class="ex-card" style="animation-delay:.35s">

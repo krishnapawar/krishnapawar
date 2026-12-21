@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="p7-t p7-d">
+  <title id="p7-t">RetentionBeast — eCommerce Retention SaaS</title>
+  <desc id="p7-d">Backend Developer. Laravel, React, MySQL, Socket.IO, AWS. eCommerce retention SaaS with backend APIs and React campaign analytics dashboard.</desc>
+  <defs>
+    <linearGradient id="p7-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1524"/><stop offset="1" stop-color="#070B13"/></linearGradient>
+    <radialGradient id="p7-glow" cx="90%" cy="20%" r="60%"><stop offset="0" stop-color="#1D4ED8" stop-opacity=".4"/><stop offset="1" stop-color="#0D1524" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .p-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .p-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .p-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="230" rx="20" fill="url(#p7-bg)"/>
+  <rect width="1200" height="230" rx="20" fill="url(#p7-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="229" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".22"/>
+  <rect x="0" y="24" width="4" height="182" rx="2" fill="#60A5FA"/>
+
+  <text class="p-mono" x="40" y="46" font-size="11" letter-spacing="2.2" fill="#60A5FA">LARAVEL · ECOMMERCE RETENTION SAAS · BACKEND DEVELOPER</text>
+  <text class="p-serif" x="40" y="88" font-size="34" font-weight="300" fill="#F8FAFC">RetentionBeast <tspan font-style="italic" font-size="24" fill="#BAE6FD">— Campaign &amp; Retention Analytics</tspan></text>
+  <text class="p-sans" x="40" y="124" font-size="14.5" fill="#94A3B8">Engineered scalable Laravel backend APIs and built a React campaign analytics dashboard for an eCommerce</text>
+  <text class="p-sans" x="40" y="146" font-size="14.5" fill="#94A3B8">retention SaaS platform with real-time Socket.IO event streams, MySQL data modeling, and AWS infrastructure.</text>
+
+  <g transform="translate(40 172)">
+    <rect width="106" height="28" rx="6" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="53" y="18" text-anchor="middle" font-size="11" fill="#BAE6FD">Laravel</text>
+    <rect x="118" width="96" height="28" rx="6" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="166" y="18" text-anchor="middle" font-size="11" fill="#BAE6FD">React</text>
+    <rect x="226" width="90" height="28" rx="6" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="271" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">MySQL</text>
+    <rect x="328" width="118" height="28" rx="6" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="387" y="18" text-anchor="middle" font-size="11" fill="#34D399">Socket.IO</text>
+    <rect x="458" width="84" height="28" rx="6" fill="#111B2E" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="500" y="18" text-anchor="middle" font-size="11" fill="#94A3B8">AWS</text>
+  </g>
+</svg>

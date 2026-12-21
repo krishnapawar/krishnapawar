@@ -39,11 +39,42 @@
 <a name="work"></a>
 <img src="assets/title-work.svg" width="100%" alt="03 Selected Work — Products, not assignments.">
 
+<a href="https://icrmonline.co.uk"><img src="assets/project-icrm.svg" width="100%" alt="ICRM Online: Cloud-Based Medical CRM and Practice Management Platform built with Laravel, Vue.js, MySQL, Socket.IO, AWS."></a>
+<p align="center">
+  <a href="https://icrmonline.co.uk"><img src="https://img.shields.io/badge/Live-icrmonline.co.uk-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=laravel" alt="ICRM Online live site"></a>
+</p>
+
+<a href="https://retentionbeast.com"><img src="assets/project-retentionbeast.svg" width="100%" alt="RetentionBeast: eCommerce Retention SaaS built with Laravel, React, MySQL, Socket.IO, AWS."></a>
+<p align="center">
+  <a href="https://retentionbeast.com"><img src="https://img.shields.io/badge/Live-retentionbeast.com-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=laravel" alt="RetentionBeast live site"></a>
+</p>
+
+<a href="https://www.freightlens.io"><img src="assets/project-freightlens.svg" width="100%" alt="FreightLens: Real-Time Ocean Freight Visibility Platform led as Senior Lead Developer using Node.js, Express.js, React.js, PostgreSQL, Socket.IO."></a>
+<p align="center">
+  <a href="https://www.freightlens.io"><img src="https://img.shields.io/badge/Live-freightlens.io-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=nodedotjs" alt="FreightLens live site"></a>
+</p>
+
+<a href="https://vnail360.com"><img src="assets/project-vnail360.svg" width="100%" alt="Vnail360: Multi-Tenant Salon Management SaaS Platform led as Senior Lead Developer using Node.js, Express.js, React.js, MySQL, Socket.IO, AWS S3."></a>
+<p align="center">
+  <a href="https://vnail360.com"><img src="https://img.shields.io/badge/Live-vnail360.com-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=nodedotjs" alt="Vnail360 live site"></a>
+</p>
+
+<a href="https://flywin.fun"><img src="assets/project-flywin.svg" width="100%" alt="Flywin: Real-Time Crash Multiplier Game Engine built with Node.js, Express.js, Next.js, Socket.IO."></a>
+<p align="center">
+  <a href="https://flywin.fun"><img src="https://img.shields.io/badge/Live-flywin.fun-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=socketdotio" alt="Flywin live site"></a>
+</p>
+
+<a href="https://pixominia.com"><img src="assets/project-pixominia.svg" width="100%" alt="Pixominia: Animation Asset Marketplace built with Node.js, Express.js, React.js, MongoDB, AWS S3."></a>
+<p align="center">
+  <a href="https://pixominia.com"><img src="https://img.shields.io/badge/Live-pixominia.com-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=amazonaws" alt="Pixominia live site"></a>
+</p>
+
+<a href="https://medwire.in"><img src="assets/project-medwire.svg" width="100%" alt="MedWire: Smart Health Records Management Platform built with Python, FastAPI, PostgreSQL, React.js, React Native APIs, OpenAI API."></a>
+<p align="center">
+  <a href="https://medwire.in"><img src="https://img.shields.io/badge/Live-medwire.in-1E40AF?style=for-the-badge&labelColor=0D1524&logoColor=F8FAFC&logo=fastapi" alt="MedWire live site"></a>
+</p>
+
 <img src="assets/project-bambiniti.svg" width="100%" alt="Bambiniti: AI-Powered Pediatric Wellness Platform built with React.js (Next.js), Python (FastAPI), PostgreSQL, OpenAI API, RAG, RSA-512.">
-<img src="assets/project-medwire.svg" width="100%" alt="MedWire: Smart Health Records Management Platform built with Python, FastAPI, PostgreSQL, React.js, React Native APIs, OpenAI API.">
-<img src="assets/project-freightlens.svg" width="100%" alt="FreightLens: Real-Time Ocean Freight Visibility Platform led as Senior Lead Developer using Node.js, Express.js, React.js, PostgreSQL, Socket.IO.">
-<img src="assets/project-pixominia.svg" width="100%" alt="Pixominia: Animation Asset Marketplace built with Node.js, Express.js, React.js, MongoDB, AWS S3.">
-<img src="assets/project-vnail360.svg" width="100%" alt="Vnail360: Multi-Tenant Salon Management SaaS Platform led as Senior Lead Developer using Node.js, Express.js, React.js, MySQL, Socket.IO, AWS S3.">
 
 <details>
   <summary>🚀 <b>Click to expand: More live production projects (7+ shipped platforms)</b></summary>
