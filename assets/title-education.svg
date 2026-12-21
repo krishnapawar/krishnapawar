@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="06 Education: Academic foundation.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="06 Education: Academic foundation.">
   <defs>
     <linearGradient id="ted-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
       <stop offset="0" stop-color="#38BDF8"/><stop offset=".6" stop-color="#0369A1"/><stop offset="1" stop-color="#0369A1" stop-opacity="0"/>
@@ -22,7 +22,7 @@
   <rect width="1200" height="120" rx="16" fill="#0B1426"/>
   <rect x=".5" y=".5" width="1199" height="119" rx="15.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
   <g class="ted-in">
-    <text class="ted-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#7DD3FC">08</tspan>   EDUCATION</text>
+    <text class="ted-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#7DD3FC">07</tspan>   EDUCATION</text>
   </g>
   <g class="ted-in ted-d2">
     <text class="ted-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F0F9FF">Academic <tspan font-style="italic" fill="url(#ted-sheen)">foundation.</tspan></text>

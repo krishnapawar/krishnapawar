@@ -22,9 +22,8 @@
   <a href="#open-source"><code>04 Open Source</code></a> ·
   <a href="#toolkit"><code>05 Toolkit</code></a> ·
   <a href="#experience"><code>06 Experience</code></a> ·
-  <a href="#github-pulse"><code>07 Pulse</code></a> ·
-  <a href="#education"><code>08 Education</code></a> ·
-  <a href="#connect"><code>09 Connect</code></a>
+  <a href="#education"><code>07 Education</code></a> ·
+  <a href="#connect"><code>08 Connect</code></a>
 </p>
 
 ---
@@ -111,28 +110,21 @@ npx node-simple-scaffold
   </ul>
 </details>
 
-<a name="github-pulse"></a>
-<img src="assets/title-stats.svg" width="100%" alt="07 GitHub Pulse — Commits and consistency.">
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=krishnapawar&hide_border=true&border_radius=16&background=0B1426&ring=38BDF8&fire=38BDF8&currStreakLabel=7DD3FC&sideLabels=94A3B8&currStreakNum=F0F9FF&sideNums=F0F9FF&dates=64748B" height="175" alt="GitHub streak stats for krishnapawar">
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=krishnapawar&label=Profile+Views&color=0369A1&labelColor=0B1426&style=for-the-badge" alt="Profile Views">
-</p>
-
 <a name="education"></a>
-<img src="assets/title-education.svg" width="100%" alt="08 Education — Academic foundation.">
+<img src="assets/title-education.svg" width="100%" alt="07 Education — Academic foundation.">
 <img src="assets/education.svg" width="100%" alt="Education: M.Tech CSE at Swami Vivekanand Institute, Indore (2021–2023) and B.E. Computer Science at Malwa Institute of Technology, Indore (2014–2018).">
 
 <a name="connect"></a>
-<img src="assets/title-connect.svg" width="100%" alt="09 Connect — Let's build something scalable.">
+<img src="assets/title-connect.svg" width="100%" alt="08 Connect — Let's build something scalable.">
 <p align="center">
   <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
   <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://github.com/krishnapawar"><img src="https://img.shields.io/badge/GitHub-krishnapawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=github" alt="GitHub profile"></a>
   <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=npm" alt="NPM profile"></a>
   <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=krishnapawar&label=Profile+Views&color=0369A1&labelColor=0B1426&style=for-the-badge" alt="Profile Views">
 </p>
 
 <a href="https://github.com/krishnapawar">
