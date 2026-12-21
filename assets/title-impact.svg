@@ -1,13 +1,13 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="02 Impact: Proof, in production.">
   <defs>
     <linearGradient id="ti-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
-      <stop offset="0" stop-color="#F59E0B"/><stop offset=".6" stop-color="#B45309"/><stop offset="1" stop-color="#B45309" stop-opacity="0"/>
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".6" stop-color="#0369A1"/><stop offset="1" stop-color="#0369A1" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ti-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
-      <stop offset="0" stop-color="#FCD34D"/><stop offset=".5" stop-color="#FFFBEB"/><stop offset="1" stop-color="#FCD34D"/>
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#F0F9FF"/><stop offset="1" stop-color="#38BDF8"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.6s" repeatCount="indefinite"/>
     </linearGradient>
-    <radialGradient id="ti-pulse"><stop offset="0" stop-color="#FFFBEB"/><stop offset=".5" stop-color="#FCD34D" stop-opacity=".6"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ti-pulse"><stop offset="0" stop-color="#F0F9FF"/><stop offset=".5" stop-color="#38BDF8" stop-opacity=".6"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .ti-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -19,16 +19,16 @@
     @keyframes ti-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .ti-in { animation: none; } .ti-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
-  <rect width="1200" height="120" rx="16" fill="#14120F"/>
-  <rect x=".5" y=".5" width="1199" height="119" rx="15.5" fill="none" stroke="#F59E0B" stroke-opacity=".18"/>
+  <rect width="1200" height="120" rx="16" fill="#0B1426"/>
+  <rect x=".5" y=".5" width="1199" height="119" rx="15.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
   <g class="ti-in">
-    <text class="ti-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#F59E0B"><tspan fill="#FDE68A">02</tspan>   IMPACT &amp; SCALE</text>
+    <text class="ti-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#7DD3FC">02</tspan>   IMPACT &amp; SCALE</text>
   </g>
   <g class="ti-in ti-d2">
-    <text class="ti-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#FFFBEB">Proof, <tspan font-style="italic" fill="url(#ti-sheen)">in production.</tspan></text>
+    <text class="ti-serif" x="38" y="84" font-size="44" font-weight="300" letter-spacing="-1" fill="#F0F9FF">Proof, <tspan font-style="italic" fill="url(#ti-sheen)">in production.</tspan></text>
   </g>
   <g class="ti-in ti-d3">
-    <text class="ti-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#A8A29E">METRICS THAT MATTER</text>
+    <text class="ti-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#94A3B8">METRICS THAT MATTER</text>
   </g>
   <path class="ti-draw" d="M40 106 H1160" stroke="url(#ti-line)" stroke-width="1"/>
   <circle cx="40" cy="106" r="7" fill="url(#ti-pulse)" opacity="0">

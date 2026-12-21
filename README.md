@@ -3,16 +3,16 @@
 </a>
 
 <p align="center">
-  <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=linkedin" alt="LinkedIn profile"></a>
-  <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=npm" alt="NPM profile"></a>
-  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
-  <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
-  <a href="https://x.com/krishna_p_15"><img src="https://img.shields.io/badge/X-@krishna__p__15-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=x" alt="X profile"></a>
-  <a href="https://www.instagram.com/krishna_p_15"><img src="https://img.shields.io/badge/Instagram-@krishna__p__15-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=instagram" alt="Instagram profile"></a>
+  <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=linkedin" alt="LinkedIn profile"></a>
+  <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=npm" alt="NPM profile"></a>
+  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
+  <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
+  <a href="https://x.com/krishna_p_15"><img src="https://img.shields.io/badge/X-@krishna__p__15-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=x" alt="X profile"></a>
+  <a href="https://www.instagram.com/krishna_p_15"><img src="https://img.shields.io/badge/Instagram-@krishna__p__15-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=instagram" alt="Instagram profile"></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=B45309&center=true&vCenter=true&width=760&lines=5%2B+years+shipping+GenAI%2C+SaaS+%26+Real-Time+Systems+%F0%9F%9A%80;Node.js+%7C+React.js+(Next.js)+%7C+Python+(FastAPI)+%7C+AWS;RAG+Pipelines+(OpenAI+%2F+Claude)+%26+RSA-512+Security;Author+of+4+Published+NPM+Packages+%F0%9F%93%A6" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1000&color=0369A1&center=true&vCenter=true&width=760&lines=5%2B+years+shipping+GenAI%2C+SaaS+%26+Real-Time+Systems+%F0%9F%9A%80;Node.js+%7C+React.js+(Next.js)+%7C+Python+(FastAPI)+%7C+AWS;RAG+Pipelines+(OpenAI+%2F+Claude)+%26+RSA-512+Security;Author+of+4+Published+NPM+Packages+%F0%9F%93%A6" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -44,37 +44,37 @@
 
 <a href="https://medwire.in"><img src="assets/project-medwire.svg" width="100%" alt="MedWire: Smart Health Records Management Platform built with Python, FastAPI, PostgreSQL, React.js, React Native APIs, OpenAI API."></a>
 <p align="center">
-  <a href="https://medwire.in"><img src="https://img.shields.io/badge/Live-medwire.in-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=fastapi" alt="MedWire live site"></a>
+  <a href="https://medwire.in"><img src="https://img.shields.io/badge/Live-medwire.in-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=fastapi" alt="MedWire live site"></a>
 </p>
 
 <a href="https://www.freightlens.io"><img src="assets/project-freightlens.svg" width="100%" alt="FreightLens: Real-Time Ocean Freight Visibility Platform led as Senior Lead Developer using Node.js, Express.js, React.js, PostgreSQL, Socket.IO."></a>
 <p align="center">
-  <a href="https://www.freightlens.io"><img src="https://img.shields.io/badge/Live-freightlens.io-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=nodedotjs" alt="FreightLens live site"></a>
+  <a href="https://www.freightlens.io"><img src="https://img.shields.io/badge/Live-freightlens.io-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=nodedotjs" alt="FreightLens live site"></a>
 </p>
 
 <a href="https://vnail360.com"><img src="assets/project-vnail360.svg" width="100%" alt="Vnail360: Multi-Tenant Salon Management SaaS Platform led as Senior Lead Developer using Node.js, Express.js, React.js, MySQL, Socket.IO, AWS S3."></a>
 <p align="center">
-  <a href="https://vnail360.com"><img src="https://img.shields.io/badge/Live-vnail360.com-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=nodedotjs" alt="Vnail360 live site"></a>
+  <a href="https://vnail360.com"><img src="https://img.shields.io/badge/Live-vnail360.com-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=nodedotjs" alt="Vnail360 live site"></a>
 </p>
 
 <a href="https://flywin.fun"><img src="assets/project-flywin.svg" width="100%" alt="Flywin: Real-Time Crash Multiplier Game Engine built with Node.js, Express.js, Next.js, Socket.IO."></a>
 <p align="center">
-  <a href="https://flywin.fun"><img src="https://img.shields.io/badge/Live-flywin.fun-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=socketdotio" alt="Flywin live site"></a>
+  <a href="https://flywin.fun"><img src="https://img.shields.io/badge/Live-flywin.fun-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=socketdotio" alt="Flywin live site"></a>
 </p>
 
 <a href="https://pixominia.com"><img src="assets/project-pixominia.svg" width="100%" alt="Pixominia: Animation Asset Marketplace built with Node.js, Express.js, React.js, MongoDB, AWS S3."></a>
 <p align="center">
-  <a href="https://pixominia.com"><img src="https://img.shields.io/badge/Live-pixominia.com-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=amazonaws" alt="Pixominia live site"></a>
+  <a href="https://pixominia.com"><img src="https://img.shields.io/badge/Live-pixominia.com-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=amazonaws" alt="Pixominia live site"></a>
 </p>
 
 <a href="https://icrmonline.co.uk"><img src="assets/project-icrm.svg" width="100%" alt="ICRM Online: Cloud-Based Medical CRM and Practice Management Platform built with Laravel, Vue.js, MySQL, Socket.IO, AWS."></a>
 <p align="center">
-  <a href="https://icrmonline.co.uk"><img src="https://img.shields.io/badge/Live-icrmonline.co.uk-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=laravel" alt="ICRM Online live site"></a>
+  <a href="https://icrmonline.co.uk"><img src="https://img.shields.io/badge/Live-icrmonline.co.uk-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=laravel" alt="ICRM Online live site"></a>
 </p>
 
 <a href="https://retentionbeast.com"><img src="assets/project-retentionbeast.svg" width="100%" alt="RetentionBeast: eCommerce Retention SaaS built with Laravel, React, MySQL, Socket.IO, AWS."></a>
 <p align="center">
-  <a href="https://retentionbeast.com"><img src="https://img.shields.io/badge/Live-retentionbeast.com-92400E?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=laravel" alt="RetentionBeast live site"></a>
+  <a href="https://retentionbeast.com"><img src="https://img.shields.io/badge/Live-retentionbeast.com-075985?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=laravel" alt="RetentionBeast live site"></a>
 </p>
 
 <details>
@@ -95,10 +95,10 @@
 <img src="assets/title-packages.svg" width="100%" alt="04 Open Source â€” Utilities, shipped to NPM.">
 <img src="assets/npm-packages.svg" width="100%" alt="4 Published NPM packages: kp-mysql-models, date-time-slots, validator-helper, and node-simple-scaffold.">
 <p align="center">
-  <a href="https://www.npmjs.com/package/@krishnapawar/kp-mysql-models"><img src="https://img.shields.io/npm/v/@krishnapawar/kp-mysql-models?style=for-the-badge&label=kp-mysql-models&labelColor=14120F&color=92400E&logo=npm&logoColor=FFFBEB" alt="kp-mysql-models on NPM"></a>
-  <a href="https://www.npmjs.com/package/@krishnapawar/date-time-slots"><img src="https://img.shields.io/npm/v/@krishnapawar/date-time-slots?style=for-the-badge&label=date-time-slots&labelColor=14120F&color=92400E&logo=npm&logoColor=FFFBEB" alt="date-time-slots on NPM"></a>
-  <a href="https://www.npmjs.com/package/@krishnapawar/validator-helper"><img src="https://img.shields.io/npm/v/@krishnapawar/validator-helper?style=for-the-badge&label=validator-helper&labelColor=14120F&color=92400E&logo=npm&logoColor=FFFBEB" alt="validator-helper on NPM"></a>
-  <a href="https://www.npmjs.com/package/node-simple-scaffold"><img src="https://img.shields.io/npm/v/node-simple-scaffold?style=for-the-badge&label=node-simple-scaffold&labelColor=14120F&color=92400E&logo=npm&logoColor=FFFBEB" alt="node-simple-scaffold on NPM"></a>
+  <a href="https://www.npmjs.com/package/@krishnapawar/kp-mysql-models"><img src="https://img.shields.io/npm/v/@krishnapawar/kp-mysql-models?style=for-the-badge&label=kp-mysql-models&labelColor=0B1426&color=075985&logo=npm&logoColor=F0F9FF" alt="kp-mysql-models on NPM"></a>
+  <a href="https://www.npmjs.com/package/@krishnapawar/date-time-slots"><img src="https://img.shields.io/npm/v/@krishnapawar/date-time-slots?style=for-the-badge&label=date-time-slots&labelColor=0B1426&color=075985&logo=npm&logoColor=F0F9FF" alt="date-time-slots on NPM"></a>
+  <a href="https://www.npmjs.com/package/@krishnapawar/validator-helper"><img src="https://img.shields.io/npm/v/@krishnapawar/validator-helper?style=for-the-badge&label=validator-helper&labelColor=0B1426&color=075985&logo=npm&logoColor=F0F9FF" alt="validator-helper on NPM"></a>
+  <a href="https://www.npmjs.com/package/node-simple-scaffold"><img src="https://img.shields.io/npm/v/node-simple-scaffold?style=for-the-badge&label=node-simple-scaffold&labelColor=0B1426&color=075985&logo=npm&logoColor=F0F9FF" alt="node-simple-scaffold on NPM"></a>
 </p>
 
 <details>
@@ -143,10 +143,10 @@ npx node-simple-scaffold
 <img src="assets/title-stats.svg" width="100%" alt="07 GitHub Pulse â€” Commits and consistency.">
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=krishnapawar&hide_border=true&border_radius=16&background=14120F&ring=F59E0B&fire=F59E0B&currStreakLabel=FDE68A&sideLabels=A8A29E&currStreakNum=FFFBEB&sideNums=FFFBEB&dates=78716C" height="175" alt="GitHub streak stats for krishnapawar">
+  <img src="https://streak-stats.demolab.com?user=krishnapawar&hide_border=true&border_radius=16&background=0B1426&ring=38BDF8&fire=38BDF8&currStreakLabel=7DD3FC&sideLabels=94A3B8&currStreakNum=F0F9FF&sideNums=F0F9FF&dates=64748B" height="175" alt="GitHub streak stats for krishnapawar">
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=krishnapawar&label=Profile+Views&color=B45309&labelColor=14120F&style=for-the-badge" alt="Profile Views">
+  <img src="https://komarev.com/ghpvc/?username=krishnapawar&label=Profile+Views&color=0369A1&labelColor=0B1426&style=for-the-badge" alt="Profile Views">
 </p>
 
 <a name="education"></a>
@@ -156,11 +156,11 @@ npx node-simple-scaffold
 <a name="connect"></a>
 <img src="assets/title-connect.svg" width="100%" alt="09 Connect â€” Let's build something scalable.">
 <p align="center">
-  <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
-  <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=linkedin" alt="LinkedIn profile"></a>
-  <a href="https://github.com/krishnapawar"><img src="https://img.shields.io/badge/GitHub-krishnapawar-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=github" alt="GitHub profile"></a>
-  <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=npm" alt="NPM profile"></a>
-  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-B45309?style=for-the-badge&labelColor=14120F&logoColor=FFFBEB&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
+  <a href="mailto:krishnapawar90906@gmail.com"><img src="https://img.shields.io/badge/Email-krishnapawar90906@gmail.com-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=gmail" alt="Email krishnapawar90906@gmail.com"></a>
+  <a href="https://linkedin.com/in/krishna-15-pawar"><img src="https://img.shields.io/badge/LinkedIn-krishna--15--pawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=linkedin" alt="LinkedIn profile"></a>
+  <a href="https://github.com/krishnapawar"><img src="https://img.shields.io/badge/GitHub-krishnapawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=github" alt="GitHub profile"></a>
+  <a href="https://www.npmjs.com/~krishnapawar"><img src="https://img.shields.io/badge/NPM-krishnapawar-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=npm" alt="NPM profile"></a>
+  <a href="https://leetcode.com/u/Krishna_pwr/"><img src="https://img.shields.io/badge/LeetCode-Krishna__pwr-0369A1?style=for-the-badge&labelColor=0B1426&logoColor=F0F9FF&logo=leetcode" alt="LeetCode profile Krishna_pwr"></a>
 </p>
 
 <a href="https://github.com/krishnapawar">

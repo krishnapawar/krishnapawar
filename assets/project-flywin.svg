@@ -2,8 +2,8 @@
   <title id="p8-t">Flywin â€” Real-Time Crash Multiplier Game Engine</title>
   <desc id="p8-d">Backend Developer. Node.js, Express.js, React (Next.js), Socket.IO. Real-time crash multiplier game with provably fair algorithm, wallet system, live leaderboard, and sub-100ms WebSocket latency for 100+ concurrent players.</desc>
   <defs>
-    <linearGradient id="p8-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14120F"/><stop offset="1" stop-color="#0A0908"/></linearGradient>
-    <radialGradient id="p8-glow" cx="90%" cy="20%" r="60%"><stop offset="0" stop-color="#B45309" stop-opacity=".4"/><stop offset="1" stop-color="#14120F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="p8-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#050B16"/></linearGradient>
+    <radialGradient id="p8-glow" cx="90%" cy="20%" r="60%"><stop offset="0" stop-color="#0369A1" stop-opacity=".4"/><stop offset="1" stop-color="#0B1426" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .p-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -12,18 +12,18 @@
   </style>
   <rect width="1200" height="230" rx="20" fill="url(#p8-bg)"/>
   <rect width="1200" height="230" rx="20" fill="url(#p8-glow)"/>
-  <rect x=".5" y=".5" width="1199" height="229" rx="19.5" fill="none" stroke="#F59E0B" stroke-opacity=".22"/>
-  <rect x="0" y="24" width="4" height="182" rx="2" fill="#34D399"/>
+  <rect x=".5" y=".5" width="1199" height="229" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".22"/>
+  <rect x="0" y="24" width="4" height="182" rx="2" fill="#7DD3FC"/>
 
-  <text class="p-mono" x="40" y="46" font-size="11" letter-spacing="2.2" fill="#34D399">REAL-TIME GAMING Â· SUB-100MS WEBSOCKET Â· BACKEND DEVELOPER</text>
-  <text class="p-serif" x="40" y="88" font-size="34" font-weight="300" fill="#FFFBEB">Flywin <tspan font-style="italic" font-size="24" fill="#FDE68A">â€” Real-Time Crash Multiplier Engine</tspan></text>
-  <text class="p-sans" x="40" y="124" font-size="14.5" fill="#A8A29E">Built a real-time crash multiplier game engine (Aviator-style) with a provably fair algorithm, atomic wallet system,</text>
-  <text class="p-sans" x="40" y="146" font-size="14.5" fill="#A8A29E">live leaderboard, and sub-100ms WebSocket latency supporting 100+ concurrent players via Socket.IO.</text>
+  <text class="p-mono" x="40" y="46" font-size="11" letter-spacing="2.2" fill="#7DD3FC">REAL-TIME GAMING Â· SUB-100MS WEBSOCKET Â· BACKEND DEVELOPER</text>
+  <text class="p-serif" x="40" y="88" font-size="34" font-weight="300" fill="#F0F9FF">Flywin <tspan font-style="italic" font-size="24" fill="#7DD3FC">â€” Real-Time Crash Multiplier Engine</tspan></text>
+  <text class="p-sans" x="40" y="124" font-size="14.5" fill="#94A3B8">Built a real-time crash multiplier game engine (Aviator-style) with a provably fair algorithm, atomic wallet system,</text>
+  <text class="p-sans" x="40" y="146" font-size="14.5" fill="#94A3B8">live leaderboard, and sub-100ms WebSocket latency supporting 100+ concurrent players via Socket.IO.</text>
 
   <g transform="translate(40 172)">
-    <rect width="152" height="28" rx="6" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/><text class="p-mono" x="76" y="18" text-anchor="middle" font-size="11" fill="#FDE68A">Node.js Â· Express</text>
-    <rect x="164" width="142" height="28" rx="6" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/><text class="p-mono" x="235" y="18" text-anchor="middle" font-size="11" fill="#FDE68A">React Â· Next.js</text>
-    <rect x="318" width="118" height="28" rx="6" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/><text class="p-mono" x="377" y="18" text-anchor="middle" font-size="11" fill="#34D399">Socket.IO</text>
-    <rect x="448" width="142" height="28" rx="6" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".28"/><text class="p-mono" x="519" y="18" text-anchor="middle" font-size="11" fill="#A8A29E">&lt;100ms Latency</text>
+    <rect width="152" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="76" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">Node.js Â· Express</text>
+    <rect x="164" width="142" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="235" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">React Â· Next.js</text>
+    <rect x="318" width="118" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="377" y="18" text-anchor="middle" font-size="11" fill="#7DD3FC">Socket.IO</text>
+    <rect x="448" width="142" height="28" rx="6" fill="#111E36" stroke="#38BDF8" stroke-opacity=".28"/><text class="p-mono" x="519" y="18" text-anchor="middle" font-size="11" fill="#94A3B8">&lt;100ms Latency</text>
   </g>
 </svg>

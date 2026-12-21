@@ -2,8 +2,8 @@
   <title id="ex-t">Work Experience â€” Krishna Pawar</title>
   <desc id="ex-d">Full Stack Developer (Senior) at Web N Soft Solution (Jun 2022 â€“ Present), Full Stack Web Developer at FODUU Design and Development (Jul 2021 â€“ Jun 2022), Web Developer Intern at Pahal Techno Vision (2018).</desc>
   <defs>
-    <linearGradient id="ex-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14120F"/><stop offset="1" stop-color="#0A0908"/></linearGradient>
-    <radialGradient id="ex-glow" cx="15%" cy="25%" r="65%"><stop offset="0" stop-color="#B45309" stop-opacity=".35"/><stop offset="1" stop-color="#14120F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ex-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#050B16"/></linearGradient>
+    <radialGradient id="ex-glow" cx="15%" cy="25%" r="65%"><stop offset="0" stop-color="#0369A1" stop-opacity=".35"/><stop offset="1" stop-color="#0B1426" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .ex-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -16,38 +16,38 @@
 
   <rect width="1200" height="370" rx="20" fill="url(#ex-bg)"/>
   <rect width="1200" height="370" rx="20" fill="url(#ex-glow)"/>
-  <rect x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="#F59E0B" stroke-opacity=".18"/>
+  <rect x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
 
-  <line x1="68" y1="54" x2="68" y2="316" stroke="#F59E0B" stroke-opacity=".28" stroke-width="1.5"/>
+  <line x1="68" y1="54" x2="68" y2="316" stroke="#38BDF8" stroke-opacity=".28" stroke-width="1.5"/>
 
   <g class="ex-card" style="animation-delay:.15s">
-    <circle cx="68" cy="70" r="6" fill="#34D399"/>
-    <circle cx="68" cy="70" r="11" fill="none" stroke="#34D399" stroke-opacity=".4">
+    <circle cx="68" cy="70" r="6" fill="#7DD3FC"/>
+    <circle cx="68" cy="70" r="11" fill="none" stroke="#7DD3FC" stroke-opacity=".4">
       <animate attributeName="r" values="8;14;8" dur="2.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values=".5;0;.5" dur="2.8s" repeatCount="indefinite"/>
     </circle>
-    <rect x="96" y="34" width="1064" height="96" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".26"/>
-    <rect x="96" y="34" width="4" height="96" rx="2" fill="#F59E0B"/>
-    <text class="ex-mono" x="122" y="60" font-size="11" letter-spacing="1.8" fill="#F59E0B">JUN 2022 â€“ PRESENT Â· INDORE</text>
-    <text class="ex-serif" x="122" y="88" font-size="23" font-weight="300" fill="#FFFBEB">Full Stack Developer (Senior) <tspan font-style="italic" fill="#FDE68A">â€” Web N Soft Solution</tspan></text>
-    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#A8A29E">Led 5+ SaaS &amp; GenAI products Â· multi-tenant (Vnail360, ICRM, Fretbox) Â· ~40% API speedup Â· 100+ concurrent Socket.IO</text>
+    <rect x="96" y="34" width="1064" height="96" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".26"/>
+    <rect x="96" y="34" width="4" height="96" rx="2" fill="#38BDF8"/>
+    <text class="ex-mono" x="122" y="60" font-size="11" letter-spacing="1.8" fill="#38BDF8">JUN 2022 â€“ PRESENT Â· INDORE</text>
+    <text class="ex-serif" x="122" y="88" font-size="23" font-weight="300" fill="#F0F9FF">Full Stack Developer (Senior) <tspan font-style="italic" fill="#7DD3FC">â€” Web N Soft Solution</tspan></text>
+    <text class="ex-sans" x="122" y="113" font-size="13.5" fill="#94A3B8">Led 5+ SaaS &amp; GenAI products Â· multi-tenant (Vnail360, ICRM, Fretbox) Â· ~40% API speedup Â· 100+ concurrent Socket.IO</text>
   </g>
 
   <g class="ex-card" style="animation-delay:.35s">
-    <circle cx="68" cy="190" r="5" fill="#F59E0B"/>
-    <rect x="96" y="148" width="1064" height="96" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".2"/>
-    <rect x="96" y="148" width="4" height="96" rx="2" fill="#FBBF24"/>
-    <text class="ex-mono" x="122" y="174" font-size="11" letter-spacing="1.8" fill="#FCD34D">JUL 2021 â€“ JUN 2022 Â· INDORE</text>
-    <text class="ex-serif" x="122" y="202" font-size="23" font-weight="300" fill="#FFFBEB">Full Stack Web Developer <tspan font-style="italic" fill="#FDE68A">â€” FODUU Design &amp; Development</tspan></text>
-    <text class="ex-sans" x="122" y="227" font-size="13.5" fill="#A8A29E">Custom CRM, LMS &amp; eCommerce systems for 10+ clients Â· SQL query optimization Â· reusable Vue.js component libraries</text>
+    <circle cx="68" cy="190" r="5" fill="#38BDF8"/>
+    <rect x="96" y="148" width="1064" height="96" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".2"/>
+    <rect x="96" y="148" width="4" height="96" rx="2" fill="#7DD3FC"/>
+    <text class="ex-mono" x="122" y="174" font-size="11" letter-spacing="1.8" fill="#38BDF8">JUL 2021 â€“ JUN 2022 Â· INDORE</text>
+    <text class="ex-serif" x="122" y="202" font-size="23" font-weight="300" fill="#F0F9FF">Full Stack Web Developer <tspan font-style="italic" fill="#7DD3FC">â€” FODUU Design &amp; Development</tspan></text>
+    <text class="ex-sans" x="122" y="227" font-size="13.5" fill="#94A3B8">Custom CRM, LMS &amp; eCommerce systems for 10+ clients Â· SQL query optimization Â· reusable Vue.js component libraries</text>
   </g>
 
   <g class="ex-card" style="animation-delay:.55s">
-    <circle cx="68" cy="304" r="5" fill="#B45309"/>
-    <rect x="96" y="262" width="1064" height="82" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".16"/>
-    <rect x="96" y="262" width="4" height="82" rx="2" fill="#B45309"/>
-    <text class="ex-mono" x="122" y="286" font-size="11" letter-spacing="1.8" fill="#A8A29E">2018 Â· INDORE</text>
-    <text class="ex-serif" x="122" y="312" font-size="21" font-weight="300" fill="#FFFBEB">Web Developer Intern <tspan font-style="italic" fill="#FDE68A">â€” Pahal Techno Vision</tspan></text>
-    <text class="ex-sans" x="122" y="333" font-size="13" fill="#A8A29E">Responsive business websites, client requirement gathering &amp; backend integration</text>
+    <circle cx="68" cy="304" r="5" fill="#0369A1"/>
+    <rect x="96" y="262" width="1064" height="82" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".16"/>
+    <rect x="96" y="262" width="4" height="82" rx="2" fill="#0369A1"/>
+    <text class="ex-mono" x="122" y="286" font-size="11" letter-spacing="1.8" fill="#94A3B8">2018 Â· INDORE</text>
+    <text class="ex-serif" x="122" y="312" font-size="21" font-weight="300" fill="#F0F9FF">Web Developer Intern <tspan font-style="italic" fill="#7DD3FC">â€” Pahal Techno Vision</tspan></text>
+    <text class="ex-sans" x="122" y="333" font-size="13" fill="#94A3B8">Responsive business websites, client requirement gathering &amp; backend integration</text>
   </g>
 </svg>

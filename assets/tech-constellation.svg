@@ -2,8 +2,8 @@
   <title id="tc-t">Tech Stack â€” Krishna Pawar</title>
   <desc id="tc-d">Languages: JavaScript, TypeScript, Python, PHP. Backend: Node.js, Express.js, FastAPI, Laravel, REST APIs, Socket.io. Frontend: React.js, Next.js, Vue.js, HTML5, CSS3. Databases: PostgreSQL, MySQL, MongoDB. AI/GenAI: GenAI, RAG, AI Agents, OpenAI API, Anthropic Claude API. Cloud/DevOps: AWS (EC2, S3, RDS, Lambda, CloudWatch, IAM, Route 53), Docker, Git, CI/CD, TDD, RSA-512.</desc>
   <defs>
-    <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14120F"/><stop offset="1" stop-color="#0A0908"/></linearGradient>
-    <radialGradient id="tc-glow" cx="85%" cy="80%" r="70%"><stop offset="0" stop-color="#B45309" stop-opacity=".35"/><stop offset="1" stop-color="#14120F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#050B16"/></linearGradient>
+    <radialGradient id="tc-glow" cx="85%" cy="80%" r="70%"><stop offset="0" stop-color="#0369A1" stop-opacity=".35"/><stop offset="1" stop-color="#0B1426" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .tc-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -15,61 +15,61 @@
 
   <rect width="1200" height="360" rx="20" fill="url(#tc-bg)"/>
   <rect width="1200" height="360" rx="20" fill="url(#tc-glow)"/>
-  <rect x=".5" y=".5" width="1199" height="359" rx="19.5" fill="none" stroke="#F59E0B" stroke-opacity=".18"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".18"/>
 
-  <g stroke="#F59E0B" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 6">
+  <g stroke="#38BDF8" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 6">
     <line x1="392" y1="100" x2="422" y2="100"/>
     <line x1="778" y1="100" x2="808" y2="100"/>
     <line x1="584" y1="260" x2="616" y2="260"/>
   </g>
-  <circle cx="392" cy="100" r="2.5" fill="#FCD34D"><animate attributeName="cx" values="392;422;392" dur="3.5s" repeatCount="indefinite"/></circle>
-  <circle cx="778" cy="100" r="2.5" fill="#FCD34D"><animate attributeName="cx" values="778;808;778" dur="3.5s" begin="1s" repeatCount="indefinite"/></circle>
-  <circle cx="584" cy="260" r="2.5" fill="#F59E0B"><animate attributeName="cx" values="584;616;584" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="392" cy="100" r="2.5" fill="#38BDF8"><animate attributeName="cx" values="392;422;392" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="778" cy="100" r="2.5" fill="#38BDF8"><animate attributeName="cx" values="778;808;778" dur="3.5s" begin="1s" repeatCount="indefinite"/></circle>
+  <circle cx="584" cy="260" r="2.5" fill="#38BDF8"><animate attributeName="cx" values="584;616;584" dur="3s" repeatCount="indefinite"/></circle>
 
   <!-- Row 1: 3 cards -->
   <g class="tc-card" style="animation-delay:.1s" transform="translate(36 30)">
-    <rect width="356" height="140" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".22"/>
-    <circle cx="330" cy="26" r="3" fill="#F59E0B"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
-    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#F59E0B">LANGUAGES &amp; FRONTEND</text>
-    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#FFFBEB">JS Â· TypeScript Â· Python Â· PHP</text>
-    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#FDE68A">React (Next.js) Â· Vue.js</text>
-    <text class="tc-mono" x="22" y="122" font-size="11" fill="#A8A29E">HTML5 Â· CSS3 Â· Tailwind Â· Blade</text>
+    <rect width="356" height="140" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#38BDF8">LANGUAGES &amp; FRONTEND</text>
+    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#F0F9FF">JS Â· TypeScript Â· Python Â· PHP</text>
+    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#7DD3FC">React (Next.js) Â· Vue.js</text>
+    <text class="tc-mono" x="22" y="122" font-size="11" fill="#94A3B8">HTML5 Â· CSS3 Â· Tailwind Â· Blade</text>
   </g>
 
   <g class="tc-card" style="animation-delay:.2s" transform="translate(422 30)">
-    <rect width="356" height="140" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".22"/>
-    <circle cx="330" cy="26" r="3" fill="#FBBF24"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin=".6s" repeatCount="indefinite"/></circle>
-    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#FBBF24">BACKEND &amp; REALTIME</text>
-    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#FFFBEB">Node.js Â· Express Â· FastAPI</text>
-    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#FDE68A">Laravel Â· Socket.IO Â· REST</text>
-    <text class="tc-mono" x="22" y="122" font-size="11" fill="#A8A29E">multi-tenant SaaS Â· real-time engines</text>
+    <rect width="356" height="140" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#7DD3FC"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin=".6s" repeatCount="indefinite"/></circle>
+    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#7DD3FC">BACKEND &amp; REALTIME</text>
+    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#F0F9FF">Node.js Â· Express Â· FastAPI</text>
+    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#7DD3FC">Laravel Â· Socket.IO Â· REST</text>
+    <text class="tc-mono" x="22" y="122" font-size="11" fill="#94A3B8">multi-tenant SaaS Â· real-time engines</text>
   </g>
 
   <g class="tc-card" style="animation-delay:.3s" transform="translate(808 30)">
-    <rect width="356" height="140" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".22"/>
-    <circle cx="330" cy="26" r="3" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
-    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#34D399">AI / GENAI</text>
-    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#FFFBEB">GenAI Â· RAG Â· AI Agents</text>
-    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#FDE68A">OpenAI API Â· Claude API</text>
-    <text class="tc-mono" x="22" y="122" font-size="11" fill="#A8A29E">context-aware pipelines Â· retrieval</text>
+    <rect width="356" height="140" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="330" cy="26" r="3" fill="#7DD3FC"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <text class="tc-mono" x="22" y="32" font-size="10.5" letter-spacing="2" fill="#7DD3FC">AI / GENAI</text>
+    <text class="tc-serif" x="22" y="68" font-size="21" font-weight="300" fill="#F0F9FF">GenAI Â· RAG Â· AI Agents</text>
+    <text class="tc-serif" x="22" y="96" font-size="21" font-weight="300" fill="#7DD3FC">OpenAI API Â· Claude API</text>
+    <text class="tc-mono" x="22" y="122" font-size="11" fill="#94A3B8">context-aware pipelines Â· retrieval</text>
   </g>
 
   <!-- Row 2: 2 wider cards -->
   <g class="tc-card" style="animation-delay:.4s" transform="translate(36 190)">
-    <rect width="548" height="140" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".22"/>
-    <circle cx="522" cy="26" r="3" fill="#F59E0B"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></circle>
-    <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#F59E0B">DATABASES &amp; SECURITY</text>
-    <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#FFFBEB">PostgreSQL Â· MySQL Â· MongoDB</text>
-    <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#FDE68A">RSA-512 Encryption Â· Isolated Tenant DBs</text>
-    <text class="tc-mono" x="24" y="122" font-size="11" fill="#A8A29E">query optimization Â· indexing Â· cryptographic data protection</text>
+    <rect width="548" height="140" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="522" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#38BDF8">DATABASES &amp; SECURITY</text>
+    <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#F0F9FF">PostgreSQL Â· MySQL Â· MongoDB</text>
+    <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#7DD3FC">RSA-512 Encryption Â· Isolated Tenant DBs</text>
+    <text class="tc-mono" x="24" y="122" font-size="11" fill="#94A3B8">query optimization Â· indexing Â· cryptographic data protection</text>
   </g>
 
   <g class="tc-card" style="animation-delay:.5s" transform="translate(616 190)">
-    <rect width="548" height="140" rx="14" fill="#1C1914" stroke="#F59E0B" stroke-opacity=".22"/>
-    <circle cx="522" cy="26" r="3" fill="#FBBF24"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="2.4s" repeatCount="indefinite"/></circle>
-    <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#FBBF24">CLOUD (AWS) &amp; DEVOPS</text>
-    <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#FFFBEB">EC2 Â· S3 Â· RDS Â· Lambda Â· Route 53</text>
-    <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#FDE68A">CloudWatch Â· IAM Â· Docker Â· CI/CD Â· TDD</text>
-    <text class="tc-mono" x="24" y="122" font-size="11" fill="#A8A29E">scalable deployments Â· media delivery Â· automated testing</text>
+    <rect width="548" height="140" rx="14" fill="#111E36" stroke="#38BDF8" stroke-opacity=".22"/>
+    <circle cx="522" cy="26" r="3" fill="#7DD3FC"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" begin="2.4s" repeatCount="indefinite"/></circle>
+    <text class="tc-mono" x="24" y="32" font-size="10.5" letter-spacing="2" fill="#7DD3FC">CLOUD (AWS) &amp; DEVOPS</text>
+    <text class="tc-serif" x="24" y="68" font-size="23" font-weight="300" fill="#F0F9FF">EC2 Â· S3 Â· RDS Â· Lambda Â· Route 53</text>
+    <text class="tc-serif" x="24" y="96" font-size="21" font-weight="300" fill="#7DD3FC">CloudWatch Â· IAM Â· Docker Â· CI/CD Â· TDD</text>
+    <text class="tc-mono" x="24" y="122" font-size="11" fill="#94A3B8">scalable deployments Â· media delivery Â· automated testing</text>
   </g>
 </svg>
